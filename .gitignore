@@ -1,0 +1,15 @@
+# Environment Variables
+.env
+
+# Python Virtual Environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+
+# Mac / System Files
+.DS_Store
